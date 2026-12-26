@@ -1,0 +1,10 @@
+{
+ "extDescription": {
+  "message": "Mjölnir от Thor Services — проходите защиту GPT-сайтов чистыми каждый раз.",
+  "description": "Extension description shown in the browser's extension list and store."
+ },
+ "actionTitle": {
+  "message": "Mjölnir",
+  "description": "Toolbar button tooltip before the extension sets its live status."
+ }
+}

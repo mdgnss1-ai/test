@@ -1,0 +1,68 @@
+{
+  "manifest_version": 3,
+  "name": "Mjölnir",
+  "short_name": "Mjölnir",
+  "version": "1.3.17",
+  "description": "__MSG_extDescription__",
+  "default_locale": "en",
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_popup": "ui/popup.html",
+    "default_icon": {
+      "16": "icon-16.png",
+      "32": "icon-32.png",
+      "48": "icon-48.png"
+    }
+  },
+  "options_ui": {
+    "page": "ui/app.html",
+    "open_in_tab": true
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "scripting",
+    "userScripts",
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "privacy",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content/bridge.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "decoy/pixel.gif"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr0F67nokgyN834Y7gYA/Gu5GYELf5+nbqkRhEzFT4u6ANMAIT9YkCwk1Pd7ydtwC4LjQNgcl2wAbwGejxpXSBO1A9Z4cb01GYOpXoB4M0QxzorMKHfedFKnRZ2NxkusVDynm8AEm+NU8VfmrzShH4KrUJ6CS9oGbXxOEEHuH+saRFjEXDlkfDWF1KnpVI7KZSikcA32LSGezE9N3P0bVL/vuSFAa6W4dPVOYSf9D3fHIitGmY7HJlhKu/CZqMpRH9PHd1efhyfof/8gQnWmg6iYX4CI6OEImdMiY9dYVTsT1nUWJXPDqxspiq2d6TeM7UeyK0EehXtYN78VdOfoQCQIDAQAB",
+  "minimum_chrome_version": "111"
+}

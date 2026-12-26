@@ -1,0 +1,10 @@
+{
+ "extDescription": {
+  "message": "Mjölnir, Thor Services की ओर से — हर बार साफ़-सुथरे होकर GPT साइटों की सुरक्षा पार करें।",
+  "description": "Extension description shown in the browser's extension list and store."
+ },
+ "actionTitle": {
+  "message": "Mjölnir",
+  "description": "Toolbar button tooltip before the extension sets its live status."
+ }
+}

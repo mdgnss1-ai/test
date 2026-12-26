@@ -1,0 +1,10 @@
+{
+ "extDescription": {
+  "message": "Thor Services 出品的 Mjölnir — 每次都以干净身份通过 GPT 网站的防护。",
+  "description": "Extension description shown in the browser's extension list and store."
+ },
+ "actionTitle": {
+  "message": "Mjölnir",
+  "description": "Toolbar button tooltip before the extension sets its live status."
+ }
+}
